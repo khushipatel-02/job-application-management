@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist/nest",
+    "rootDir": "./src"
+  },
+  "include": [
+    "src/main.ts",
+    "src/app.module.ts",
+    "src/app.controller.ts",
+    "src/config/env.ts",
+    "src/common/**/*.ts",
+    "src/database/**/*.ts",
+    "src/auth/**/*.ts",
+    "src/applications/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist"]
+}
